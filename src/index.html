@@ -1,0 +1,139 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <title>Arcane</title>
+</head>
+
+<body class="bg-[#EFEFEE]">
+    <nav class="w-full h-30 flex items-center justify-between" id="navbar">
+        <div class="flex flex-col gap-1 cursor-pointer md:hidden absolute left-8 " id="hamburger">
+            <div class="w-6 h-0.5 bg-black"></div>
+            <div class="w-6 h-0.5 bg-black"></div>
+            <div class="w-6 h-0.5 bg-black"></div>
+        </div>
+        <div class="w-1/3">
+
+            <ul class="hidden fixed top-0 left-0 w-full h-full bg-amber-100 flex flex-col items-center justify-center gap-10 text-2xl font-semibold z-50 md:static md:h-auto md:w-auto md:bg-transparent md:flex md:flex-row md:gap-5 md:text-base lg:gap-14 "
+                id="menu">
+
+                <li class="absolute top-5 right-5 cursor-pointer text-3xl md:hidden" id="closeBtn">&times;</li>
+
+                <li><a href="#" class="text-primary hover:text-secondary transition-colors"> Home </a></li>
+                <li><a href="#" class="text-primary hover:text-secondary transition-colors"> Portfolio </a></li>
+                <li><a href="#" class="text-primary hover:text-secondary transition-colors"> Blog </a></li>
+                <li><a href="#" class="text-primary hover:text-secondary font-secondary transition-colors"> About </a>
+                </li>
+            </ul>
+        </div>
+        <div class="w-1/3 flex justify-center absolute left-1/2 -translate-x-1/2 md:static md:translate-x-0">
+            <img src="images/Arcane.png" alt="">
+        </div>
+
+        <div class="hidden w-1/3 h-6 md:flex justify-center gap-8">
+            <img src="images/instagram.svg" alt="">
+            <img src="images/facebook.svg" alt="">
+            <img src="images/Twitter.svg" alt="">
+            <img src="images/Linkedin.svg" alt="">
+        </div>
+    </nav>
+
+    <section class="">
+        <h1 class="p-10  text-center">
+            <span class="block font-secondary md:inline text-5xl font-bold">Natalie</span>
+            <span class="block font-secondary md:inline text-5xl font-bold md:ml-2">Sihombing</span>
+        </h1>
+
+        <div class="w-full h-auto flex flex-col md:flex-row">
+            <!-- تصویر -->
+            <div class="flex justify-center order-1 md:order-2 w-full md:w-1/3">
+                <img src="images/happy-girl.png" alt="" class="md:hidden">
+                <img src="images/happy-girl-2.png" alt="" class="hidden md:block w-130">
+            </div>
+
+            <!-- توضیحات -->
+            <div class="order-2 md:order-3 w-full md:w-1/3">
+                <h3 class="text-2xl font-medium font-secondary text-primary md:text-3xl p-5">Web Specialist based in
+                    Jakarta</h3>
+                <div class="p-5">
+                    <p class="text-base font-normal font-primary text-thirdary">
+                        Lorem ipsum dolor sit amet, consectetur <br>
+                        adipiscing elit, sed do eiusmod tempor incididunt <br>
+                        ut labore et dolore magna aliqua.
+                        <br><br>
+                        Ut enim ad minim veniam, quis nostrud <br>
+                        exercitation ullamco laboris nisi ut aliquip ex ea <br>
+                        commodo consequat.
+                    </p>
+
+                    <button
+                        class="w-31 h-11.5 bg-primary text-[#F6F6F6] font-normal text-base font-primary mt-8.5">Hireme</button>
+
+                    <div class="w-80 h-15 flex mt-18">
+                        <div class="w-1/3 h-20 text-center">
+                            <span class="font-secondary font-medium text-2xl text-primary">13 Years </span>
+                            <span class="text-lg font-normal font-primary text-secondary">Experience</span>
+                        </div>
+                        <div class="w-1/3 h-20 text-center">
+                            <span class="font-secondary font-medium text-2xl text-primary">256+ </span><br>
+                            <span class="text-lg font-normal font-primary text-secondary">Clients</span>
+                        </div>
+                        <div class="w-1/3 h-20 text-center">
+                            <span class="font-secondary font-medium text-2xl text-primary">99.8% </span>
+                            <span class="text-lg font-normal font-primary text-secondary">Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service -->
+            <div class="w-full md:w-1/3 flex justify-center order-3 md:order-1">
+                <div class="w-73.5 h-122 mt-5">
+                    <div class="w-full h-8 flex justify-center md:justify-start">
+                        <span class="font-secondary font-medium text-3xl text-primary">Service</span>
+                    </div>
+                    <div class="w-full h-104">
+                        <div class="w-full mt-8 h-35">
+                            <div class="flex items-center gap-3">
+                                <div class="w-15 h-15 bg-white flex justify-center items-center">
+                                    <img src="images/Group.png" alt="">
+                                </div>
+                                <span class="font-secondary font-medium text-lg text-primary">Web Development</span>
+                            </div>
+                            <p class="font-normal font-primary text-[#909090] mt-4">Lorem ipsum dolor sit amet, <br>
+                                consectetur adipiscing elit</p>
+                        </div>
+                        <div class="w-full h-35">
+                            <div class="flex items-center gap-3">
+                                <div class="w-15 h-15 bg-white flex justify-center items-center">
+                                    <img src="images/Group (1).png" alt="">
+                                </div>
+                                <span class="font-secondary font-medium text-lg text-primary">UI/UX Design</span>
+                            </div>
+                            <p class="font-normal font-primary text-[#909090] mt-4">Lorem ipsum dolor sit amet, <br>
+                                consectetur adipiscing elit</p>
+                        </div>
+                        <div class="w-full h-3">
+                            <div class="flex items-center gap-3">
+                                <div class="w-15 h-15 bg-white flex justify-center items-center">
+                                    <img src="images/Group (2).png" alt="">
+                                </div>
+                                <span class="font-secondary font-medium text-lg text-primary">Web Consulting</span>
+                            </div>
+                            <p class="font-normal font-primary text-[#909090] mt-4">Lorem ipsum dolor sit amet, <br>
+                                consectetur adipiscing elit</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="hamburger.js"></script>
+</body>
+
+</html>

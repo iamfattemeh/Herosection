@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+
+@import "tailwindcss";
+
+
+@theme {
+    --color-primary: #303030;
+    --color-secondary: #CAC6BB;
+    --color-thirdary: #909090;
+    --font-primary: "Quattrocento", serif;
+    --font-secondary: "Oswald", serif;
+}
+@layer base{
+    body{
+        color: var(--color-primary);
+        font-family: var(--font-primary);
+        font-family: var(--font-secondary);
+    }
+}
+@layer components{
+    
+}
